@@ -1,0 +1,17 @@
+name: Compilar
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  texto:
+    runs-on: ubuntu-latest
+    container: swift:6.2
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test --package-path Texto
+  app:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && xcodegen generate
+      - run: >-
+          xcodebuild build -project Decilo.xcodeproj -scheme Decilo
+          -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO

@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+*.xcodeproj
+DerivedData/
+App/Info.plist
+Teclado/Info.plist
+*.entitlements
+xcuserdata/
