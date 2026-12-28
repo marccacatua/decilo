@@ -2,7 +2,7 @@
 
 Teclado de dictado para iPhone, en español. Tocás el sol, hablás y el texto aparece en la app donde estés. La voz se procesa dentro del teléfono. Gratis, con propina opcional.
 
-**Estado: 0.1, sin compilar todavía en Xcode ni probada en un iPhone.** Lo único probado es la limpieza de texto (`Texto/`).
+**Estado: 0.1. Compila en GitHub Actions, pero todavía no se probó en un iPhone.** Las pruebas automáticas cubren solo la limpieza de texto (`Texto/`).
 
 ## Probarla en tu iPhone
 
